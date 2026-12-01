@@ -311,7 +311,7 @@
         h += sbStrip();
 
         h += '<div class="tiles">' +
-            '<div class="tile"><div class="tile-k">Объектов на обслуживании</div><div class="tile-v">4</div><div class="tile-n">Пресненский ярус</div></div>' +
+            '<div class="tile"><div class="tile-k">Объектов на обслуживании</div><div class="tile-v">4</div><div class="tile-n">Пресненский район</div></div>' +
             '<div class="tile t-ok"><div class="tile-k">Активных нарядов</div><div class="tile-v">1</div><div class="tile-n">№ 4451, сегодня 22:00</div></div>' +
             '<div class="tile t-danger"><div class="tile-k">Аварийных закрытий<br>за 30 дней</div><div class="tile-v">2</div><div class="tile-n">№ 4412, № 4438</div></div>' +
             '<div class="tile t-warn"><div class="tile-k">Последний вход</div><div class="tile-v small">18.09.2054<br>19:31</div><div class="tile-n">терминал МВ-ЭСТ/04</div></div>' +
